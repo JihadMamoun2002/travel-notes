@@ -26,6 +26,20 @@ python journal.py waterfall
 
 See [pull request #1](https://github.com/JihadMamoun2002/travel-notes/pull/1). The four checks were run against matching source files in a separate practice environment on December 4, 2026.
 
+## Project links
+
+- [Live project page](https://jihadmamoun2002.github.io/travel-notes/)
+- [Project wiki](https://github.com/JihadMamoun2002/travel-notes/wiki)
+- [Version 1.0.0 release](https://github.com/JihadMamoun2002/travel-notes/releases/tag/v1.0.0)
+
+### Reproduce the checks
+
+```sh
+python -m unittest -v
+```
+
+> The destination records are examples used to test keyword matching.
+
 ## Contributing
 
 Open an issue, create a feature branch, test changes and submit a pull request. Sample entries are illustrative, not personal travel records.
